@@ -1,1 +1,162 @@
-/* You can add global styles to this file, and also import other style files */
+/* src/styles.css - global layout + theme (modern dashboard look) */
+
+/* Reset-ish */
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif; background: #1a202c; color: #e2e8f0; }
+
+/* App grid */
+.app-container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: 72px 1fr 64px;
+  min-height: 100vh;
+  gap: 1rem;
+}
+
+/* Header */
+.app-header {
+  grid-area: header;
+  background: linear-gradient(90deg,#2cc36b 0%, #219653 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  font-weight: 700;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 14px rgba(16,24,40,0.08);
+}
+
+/* Sidebar */
+.sidebar {
+  grid-area: sidebar;
+  background: #ffffff;
+  border-right: 1px solid #e8eef5;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 8px;
+  border-radius: 10px;
+  color: #2f3a44;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .12s ease, background .12s ease, color .12s ease;
+}
+.sidebar li:hover {
+  transform: translateX(6px);
+  background: #f2fbf6;
+  color: #1f8b4b;
+}
+
+/* Main area */
+.main-content {
+  grid-area: main;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Footer */
+.app-footer {
+  grid-area: footer;
+  background: #23282b;
+  color: #dfe6ea;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* Generic card used across components */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(13,24,36,0.06);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(13,24,36,0.09); }
+
+/* header-card specifics */
+.header-card { display:flex; gap: 1rem; align-items:center; }
+.avatar {
+  width:72px; height:72px; border-radius:50%; object-fit:cover;
+  box-shadow: 0 8px 20px rgba(34,77,46,0.12); border: 3px solid rgba(255,255,255,0.08);
+}
+.name-role h1 { margin:0; font-size:1.25rem; }
+.name-role p { margin:0; color:#55606a; font-weight:600; }
+
+/* Forms / inputs */
+input, textarea {
+  width:100%;
+  padding: 0.65rem;
+  border-radius: 10px;
+  border: 1px solid #e6edf3;
+  background: #fbfdff;
+  font-size: 0.95rem;
+  margin-top: 0.6rem;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #2cc36b;
+  box-shadow: 0 10px 30px rgba(34,140,84,0.08);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 0.6rem 1rem;
+  background: #2cc36b;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.btn:hover { filter: brightness(.96); transform: translateY(-2px); }
+
+/* Experience job list */
+.jobs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+.job-card {
+  background: linear-gradient(180deg,#ffffff,#fbfcff);
+  border-radius: 10px;
+  padding: 0.75rem;
+  box-shadow: 0 6px 18px rgba(12,20,32,0.04);
+}
+.job-card h3 { margin:0; font-size:1rem; }
+.job-card .muted { color:#6b7785; margin-top:0.25rem; font-size:0.9rem; }
+
+/* make contact full width on large screens */
+@media (min-width: 992px) {
+  app-contact { grid-column: 1 / -1; }
+}
+
+/* responsive tweaks */
+@media (max-width: 880px) {
+  .app-container {
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: 64px 1fr auto 64px;
+  }
+  .main-content { grid-template-columns: 1fr; padding: 1rem; }
+  .sidebar { padding: 1rem; border-top: 1px solid #e8eef5; }
+}

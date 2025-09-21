@@ -1,0 +1,135 @@
+.contact-container {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  padding: 2.2rem 2rem;
+  background: #3c4757;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.7rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #81a1c1;
+}
+
+.form-group {
+  margin-bottom: 1.3rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #a0aec0;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  border: 1.5px solid #4a5568;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  background: #2d3748;
+  color: #e2e8f0;
+  transition: border 0.2s;
+}
+
+.form-control:focus {
+
+  border: 1.5px solid #81a1c1;
+  outline: none;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 0.9rem 0;
+  background: #4a5568;
+  color: #e2e8f0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  transition: background 0.2s;
+}
+
+
+button[type="submit"]:hover {
+  background: #5a6275;
+}
+
+.social-links {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.social-links h3 {
+  color: #81a1c1;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.social-grid {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.2rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.social-link.github {
+  background: #2d3748;
+  color: #e2e8f0;
+  border: 1px solid #4a5568;
+}
+
+.social-link.email {
+  background: #4a5568;
+  color: #e2e8f0;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #4cafef, #2d89ff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #2d89ff, #1c6ed9);
+}
+
+.success-msg {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #28a745;
+  font-weight: 600;
+}

@@ -1,0 +1,92 @@
+ .experience-container {
+  max-width: 800px;
+  margin: 2.5rem auto;
+  padding: 2.2rem 2rem;
+  background: #3c4757;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.experience-container h2 {
+  margin-bottom: 1.2rem;
+  font-size: 2rem;
+  color: #81a1c1;
+  font-weight: 700;
+}
+
+.experience-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 1.7rem;
+}
+
+.experience-form input {
+  flex: 1;
+  padding: 0.7rem;
+  border: 1.5px solid #4a5568;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  background: #2d3748;
+  color: #e2e8f0;
+  transition: border 0.2s;
+}
+
+.experience-form input:focus {
+  border: 1.5px solid #81a1c1;
+  outline: none;
+}
+
+.experience-form button {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  background: #4a5568;
+  color: #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.experience-form button:hover {
+  background: #5a6275;
+}
+
+.job-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.job-card {
+  background: #2d3748;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  padding: 1.2rem 1.5rem;
+  min-width: 220px;
+  flex: 1 1 220px;
+  transition: box-shadow 0.2s;
+  border: 1px solid #4a5568;
+}
+
+.job-card:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+.job-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #81a1c1;
+  font-size: 1.15rem;
+}
+
+.company {
+  color: #a0aec0;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+
+.period {
+  color: #718096;
+  font-size: 0.98rem;
+}
+
